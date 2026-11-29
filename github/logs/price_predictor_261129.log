@@ -1,0 +1,99 @@
+2026-11-29 09:11:01,545 - INFO - Starting price prediction process
+2026-11-29 09:11:01,545 - INFO - Loading data files...
+2026-11-29 09:11:01,569 - INFO - Loaded Refurbed_261108.json with 5483 products
+2026-11-29 09:11:01,595 - INFO - Loaded Refurbed_260215.json with 5728 products
+2026-11-29 09:11:01,619 - INFO - Loaded Refurbed_260517.json with 5734 products
+2026-11-29 09:11:01,641 - INFO - Loaded Refurbed_260426.json with 5731 products
+2026-11-29 09:11:01,722 - INFO - Loaded Refurbed_261011.json with 5485 products
+2026-11-29 09:11:01,747 - INFO - Loaded Refurbed_260201.json with 5723 products
+2026-11-29 09:11:01,767 - INFO - Loaded Refurbed_261025.json with 5484 products
+2026-11-29 09:11:01,788 - INFO - Loaded Refurbed_260503.json with 5732 products
+2026-11-29 09:11:01,810 - INFO - Loaded Refurbed_260531.json with 5734 products
+2026-11-29 09:11:01,829 - INFO - Loaded Refurbed_261115.json with 5484 products
+2026-11-29 09:11:01,869 - INFO - Loaded Refurbed_250817.json with 6846 products
+2026-11-29 09:11:01,911 - INFO - Loaded Refurbed_250615.json with 6850 products
+2026-11-29 09:11:02,026 - INFO - Loaded Refurbed_260405.json with 5729 products
+2026-11-29 09:11:02,066 - INFO - Loaded Refurbed_250629.json with 6849 products
+2026-11-29 09:11:02,089 - INFO - Loaded Refurbed_251102.json with 5729 products
+2026-11-29 09:11:02,130 - INFO - Loaded Refurbed_250518.json with 6773 products
+2026-11-29 09:11:02,155 - INFO - Loaded Refurbed_260104.json with 5728 products
+2026-11-29 09:11:02,176 - INFO - Loaded Refurbed_260816.json with 5487 products
+2026-11-29 09:11:02,200 - INFO - Loaded Refurbed_251221.json with 5726 products
+2026-11-29 09:11:02,221 - INFO - Loaded Refurbed_260719.json with 5486 products
+2026-11-29 09:11:02,242 - INFO - Loaded Refurbed_260510.json with 5731 products
+2026-11-29 09:11:02,391 - INFO - Loaded Refurbed_260927.json with 5484 products
+2026-11-29 09:11:02,432 - INFO - Loaded Refurbed_250608.json with 6849 products
+2026-11-29 09:11:02,454 - INFO - Loaded Refurbed_260913.json with 5485 products
+2026-11-29 09:11:02,473 - INFO - Loaded Refurbed_260802.json with 5484 products
+2026-11-29 09:11:02,498 - INFO - Loaded Refurbed_260301.json with 5731 products
+2026-11-29 09:11:02,538 - INFO - Loaded Refurbed_250720.json with 6846 products
+2026-11-29 09:11:02,578 - INFO - Loaded Refurbed_250803.json with 6847 products
+2026-11-29 09:11:02,601 - INFO - Loaded Refurbed_250831.json with 5765 products
+2026-11-29 09:11:02,621 - INFO - Loaded Refurbed_260621.json with 5486 products
+2026-11-29 09:11:02,643 - INFO - Loaded Refurbed_251228.json with 5726 products
+2026-11-29 09:11:02,662 - INFO - Loaded Refurbed_261101.json with 5483 products
+2026-11-29 09:11:02,684 - INFO - Loaded Refurbed_260419.json with 5731 products
+2026-11-29 09:11:02,897 - INFO - Loaded Refurbed_251005.json with 5731 products
+2026-11-29 09:11:02,919 - INFO - Loaded Refurbed_251116.json with 5716 products
+2026-11-29 09:11:02,947 - INFO - Loaded Refurbed_250824.json with 6847 products
+2026-11-29 09:11:02,985 - INFO - Loaded Refurbed_250727.json with 6847 products
+2026-11-29 09:11:03,004 - INFO - Loaded Refurbed_260726.json with 5151 products
+2026-11-29 09:11:03,043 - INFO - Loaded Refurbed_250810.json with 6846 products
+2026-11-29 09:11:03,093 - INFO - Loaded Refurbed_250601.json with 6799 products
+2026-11-29 09:11:03,119 - INFO - Loaded Refurbed_260118.json with 5728 products
+2026-11-29 09:11:03,177 - INFO - Loaded Refurbed_250706.json with 6849 products
+2026-11-29 09:11:03,202 - INFO - Loaded Refurbed_250914.json with 5733 products
+2026-11-29 09:11:03,225 - INFO - Loaded Refurbed_260208.json with 5729 products
+2026-11-29 09:11:03,266 - INFO - Loaded Refurbed_250421.json with 6709 products
+2026-11-29 09:11:03,292 - INFO - Loaded Refurbed_250921.json with 5724 products
+2026-11-29 09:11:03,313 - INFO - Loaded Refurbed_260705.json with 5486 products
+2026-11-29 09:11:03,334 - INFO - Loaded Refurbed_260628.json with 5486 products
+2026-11-29 09:11:03,625 - INFO - Loaded Refurbed_251026.json with 5729 products
+2026-11-29 09:11:03,664 - INFO - Loaded Refurbed_250312.json with 6589 products
+2026-11-29 09:11:03,683 - INFO - Loaded Refurbed_260712.json with 5486 products
+2026-11-29 09:11:03,705 - INFO - Loaded Refurbed_251109.json with 5729 products
+2026-11-29 09:11:03,727 - INFO - Loaded Refurbed_250907.json with 5768 products
+2026-11-29 09:11:03,747 - INFO - Loaded Refurbed_261122.json with 5485 products
+2026-11-29 09:11:03,788 - INFO - Loaded Refurbed_250511.json with 6760 products
+2026-11-29 09:11:03,814 - INFO - Loaded Refurbed_260111.json with 5727 products
+2026-11-29 09:11:03,837 - INFO - Loaded Refurbed_251214.json with 5729 products
+2026-11-29 09:11:03,860 - INFO - Loaded Refurbed_251123.json with 5729 products
+2026-11-29 09:11:03,880 - INFO - Loaded Refurbed_260809.json with 5486 products
+2026-11-29 09:11:03,920 - INFO - Loaded Refurbed_250713.json with 6850 products
+2026-11-29 09:11:03,939 - INFO - Loaded Refurbed_260830.json with 5486 products
+2026-11-29 09:11:03,958 - INFO - Loaded Refurbed_261018.json with 5483 products
+2026-11-29 09:11:03,978 - INFO - Loaded Refurbed_260614.json with 5485 products
+2026-11-29 09:11:04,001 - INFO - Loaded Refurbed_251019.json with 5729 products
+2026-11-29 09:11:04,021 - INFO - Loaded Refurbed_260823.json with 5486 products
+2026-11-29 09:11:04,044 - INFO - Loaded Refurbed_260222.json with 5730 products
+2026-11-29 09:11:04,382 - INFO - Loaded Refurbed_260315.json with 5728 products
+2026-11-29 09:11:04,423 - INFO - Loaded Refurbed_250525.json with 6801 products
+2026-11-29 09:11:04,448 - INFO - Loaded Refurbed_260322.json with 5730 products
+2026-11-29 09:11:04,490 - INFO - Loaded Refurbed_250504.json with 6743 products
+2026-11-29 09:11:04,513 - INFO - Loaded Refurbed_261004.json with 5483 products
+2026-11-29 09:11:04,533 - INFO - Loaded Refurbed_261129.json with 5485 products
+2026-11-29 09:11:04,558 - INFO - Loaded Refurbed_251207.json with 5728 products
+2026-11-29 09:11:04,580 - INFO - Loaded Refurbed_260412.json with 5731 products
+2026-11-29 09:11:04,604 - INFO - Loaded Refurbed_250928.json with 5729 products
+2026-11-29 09:11:04,625 - INFO - Loaded Refurbed_251130.json with 5729 products
+2026-11-29 09:11:04,646 - INFO - Loaded Refurbed_260607.json with 5735 products
+2026-11-29 09:11:04,687 - INFO - Loaded Refurbed_250622.json with 6847 products
+2026-11-29 09:11:04,712 - INFO - Loaded Refurbed_251012.json with 5731 products
+2026-11-29 09:11:04,734 - INFO - Loaded Refurbed_260125.json with 5729 products
+2026-11-29 09:11:04,754 - INFO - Loaded Refurbed_260906.json with 5486 products
+2026-11-29 09:11:04,774 - INFO - Loaded Refurbed_260920.json with 5483 products
+2026-11-29 09:11:04,795 - INFO - Loaded Refurbed_260524.json with 5733 products
+2026-11-29 09:11:04,819 - INFO - Loaded Refurbed_260308.json with 5731 products
+2026-11-29 09:11:04,841 - INFO - Loaded Refurbed_260329.json with 5730 products
+2026-11-29 09:11:04,881 - INFO - Loaded Refurbed_250413.json with 6685 products
+2026-11-29 09:11:04,881 - INFO - Found 86 data files
+2026-11-29 09:11:04,882 - INFO - Preparing price history...
+2026-11-29 09:11:05,079 - INFO - Prepared price history for 6865 products
+2026-11-29 09:11:05,079 - INFO - Building prediction models...
+2026-11-29 09:11:08,767 - INFO - Built prediction models for 6852 products
+2026-11-29 09:11:08,768 - INFO - Generating predictions...
+2026-11-29 09:11:10,045 - INFO - Generated predictions for 6852 products
+2026-11-29 09:11:10,045 - INFO - Saving predictions...
+2026-11-29 09:11:10,456 - INFO - Saved predictions to /home/runner/work/M3-scraper/M3-scraper/docs/price_predictions.json
+2026-11-29 09:11:10,458 - INFO - Generating summary statistics...
+2026-11-29 09:11:10,464 - INFO - Price prediction process completed successfully
